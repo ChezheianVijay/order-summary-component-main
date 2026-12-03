@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+
+:root {
+    /* ## Font */
+
+    /* Family: [Red Hat Display](https: //fonts.google.com/specimen/Red+Hat+Display)
+            Weights: 500, 700, 900 */
+
+    /* ## Colors */
+
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+
+    /* ## Neutral  */
+
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+
+    /* ## Typography  (paragraph)*/
+
+    --Font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    line-height: 1.5;
+    font-family: "Red Hat Display", sans-serif;
+    font-style: normal;
+    background-color: var(--Blue-100);
+    background-image: url("./images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 380px;
+    border-radius: 16px;
+    background-color: white;
+    overflow: hidden;
+}
+
+.image {
+    width: 100%;
+}
+
+.crd-content {
+    padding: 10px 25px 25px;
+}
+
+.crd-heading {
+    font-size: 24px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--Blue-950);
+}
+
+.crd-para {
+    font-size: var(--Font-size);
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: var(--Gray-600);
+}
+
+.plan {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--Blue-50);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 24px;
+}
+
+.music-icon {
+    height: 38px;
+    margin-left: 30px;
+}
+
+.term {
+    margin-left: -45px;
+}
+
+.annual {
+    font-weight: 900;
+    font-size: 14px;
+    color: var(--Blue-950);
+}
+
+.cost {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--Gray-600);
+}
+
+.links {
+    font-size: 14px;
+    color: var(--Blue-700);
+    margin-right: 28px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.links:hover {
+    color: hsl(245deg 93.16% 69.95%);
+}
+
+.payment {
+    border: none;
+    width: 100%;
+    font-size: 14px;
+    font-weight: 700;
+    height: 45px;
+    border-radius: 12px;
+    background-color: var(--Blue-700);
+    color: var(--Blue-50);
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment:hover {
+    background-color: hsl(245deg 93.16% 69.95%);
+}
+
+.cancel {
+    border: none;
+    width: 100%;
+    font-size: 14px;
+    font-weight: 700;
+    height: 45px;
+    border-radius: 12px;
+    background-color: transparent;
+    color: var(--Gray-600);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.cancel:hover {
+    color: var(--Blue-950);
+}
+
+@media(max-width:425px) {
+    body {
+        background-image: url("/images/pattern-background-mobile.svg");
+    }
+
+    .card {
+        width: 260px;
+    }
+
+    .crd-content {
+        padding: 5px 15px 15px;
+    }
+
+    .crd-heading {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .crd-para {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .plan {
+        margin-bottom: 18px;
+        padding: 8px;
+    }
+
+    .music-icon {
+        height: 34px;
+        margin-left: 10px;
+    }
+
+    .term {
+        margin-left: -14px;
+    }
+
+    .annual {
+        font-size: 12px;
+    }
+
+    .cost {
+        font-size: 12px;
+    }
+
+    .links {
+        font-size: 12px;
+        margin-right: 15px;
+    }
+
+    .payment {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .cancel {
+        height: 40px;
+        font-size: 12px;
+    }
+}
